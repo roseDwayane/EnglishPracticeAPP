@@ -1,0 +1,46 @@
+# Two stages, like Hygiea: fast Linux checks first, then the iOS build + tests.
+# TestFlight upload stays manual (Scripts/ is where the archive command will live).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Domain layer imports Foundation only
+        run: ./Scripts/dependency_rules.sh
+      - name: Pipeline unit tests
+        run: python3 -m unittest discover -s pipeline/tests -v
+      - name: Committed content.sqlite matches the seeds
+        run: python3 pipeline/build.py check
+
+  ios:
+    needs: checks
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Resolve a simulator
+        id: sim
+        run: |
+          DEVICE=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone [^(]+' | sed 's/ *$//')
+          echo "device=$DEVICE" >> "$GITHUB_OUTPUT"
+          echo "Using simulator: $DEVICE"
+      - name: Build and test
+        run: |
+          set -o pipefail
+          xcodebuild -project EnglishPractice.xcodeproj -scheme EnglishPractice \
+            -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.device }}" \
+            CODE_SIGNING_ALLOWED=NO test

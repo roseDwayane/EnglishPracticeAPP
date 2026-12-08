@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fw-ig",
+    "track": "igListening",
+    "name": "Three-pass listening",
+    "summaryZh": "一支 15–60 秒的短片聽三遍，每遍目的不同，最後收一句口語進句庫。",
+    "steps": [
+      {"title": "Blind", "detailZh": "不開字幕聽一遍，只抓大意：誰在說、在說什麼、語氣如何。"},
+      {"title": "Check", "detailZh": "開字幕再聽，標出沒聽懂的地方，通常是連音、弱讀或俚語。"},
+      {"title": "Shadow", "detailZh": "挑 15–30 秒跟讀，模仿節奏與語調；把最想學的那句收進句庫。"}
+    ]
+  },
+  {
+    "id": "fw-speech",
+    "track": "speech",
+    "name": "Two-sentence summary",
+    "summaryZh": "聽完一段演講，用兩句英文總結：一句講主張，一句講理由或證據。",
+    "steps": [
+      {"title": "Listen for signposts", "detailZh": "注意講者的路標句（first, the key point is, to wrap up），它們標出結構。"},
+      {"title": "Claim", "detailZh": "第一句：講者最主要的主張是什麼？"},
+      {"title": "Support", "detailZh": "第二句：他用什麼理由、數據或例子支撐？"}
+    ]
+  },
+  {
+    "id": "fw-smalltalk",
+    "track": "smallTalk",
+    "name": "FORD + answer, add, ask",
+    "summaryZh": "話題從 FORD 找；每次回答都用「回答＋補一句＋反問」，對話就不會斷。",
+    "steps": [
+      {"title": "Open", "detailZh": "用場合開場：環境、活動、共同經驗。"},
+      {"title": "Answer + add", "detailZh": "回答對方，再多補一個細節，給對方接話的鉤子。"},
+      {"title": "Ask back", "detailZh": "反問或延伸提問，從 Family、Occupation、Recreation、Dreams 找題。"},
+      {"title": "Shift", "detailZh": "話題用完時，用轉折句換到下一個 FORD 題目。"},
+      {"title": "Close", "detailZh": "友善收尾，留下之後再聊的可能。"}
+    ]
+  },
+  {
+    "id": "fw-meeting",
+    "track": "meeting",
+    "name": "Progress → Blockers → Next steps",
+    "summaryZh": "固定會議報告用三段式：做了什麼、卡在哪、接下來做什麼。每段一到兩句，控制在兩分鐘。",
+    "steps": [
+      {"title": "Progress", "detailZh": "先講結論與數字，再講細節。"},
+      {"title": "Blockers", "detailZh": "具體說卡在哪、需要誰幫什麼。沒有就說沒有。"},
+      {"title": "Next steps", "detailZh": "下次會議前會完成什麼，給出時間點。"},
+      {"title": "Q&A buffer", "detailZh": "被問倒時先用緩衝句爭取時間，或承諾會後回覆。"}
+    ]
+  },
+  {
+    "id": "fw-paper",
+    "track": "paper",
+    "name": "Three-stage skim",
+    "summaryZh": "先掃結構再細讀，邊讀邊收兩個學術句型。",
+    "steps": [
+      {"title": "Survey", "detailZh": "讀標題、摘要、圖表與結論，判斷值不值得細讀。"},
+      {"title": "Structure", "detailZh": "讀每段第一句與方法概要，抓出研究問題、缺口與主要結果。"},
+      {"title": "Harvest", "detailZh": "細讀關鍵段落，收集指出缺口、謹慎下結論、對比結果的句型。"}
+    ]
+  },
+  {
+    "id": "fw-email",
+    "track": "email",
+    "name": "BLUF",
+    "summaryZh": "Bottom Line Up Front：第一句就講目的與請求；兩項以上一律條列。",
+    "steps": [
+      {"title": "Bottom line", "detailZh": "第一句講你要對方做什麼、何時之前。"},
+      {"title": "Context", "detailZh": "只補對方做決定需要的背景。"},
+      {"title": "List", "detailZh": "兩項以上的事項、選項或日期，一律條列。"},
+      {"title": "Close", "detailZh": "說明下一步，或感謝對方的時間。"}
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+name: EnglishPractice
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""   # fill in your team ID before archiving for TestFlight
+targets:
+  EnglishPractice:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: English Practice
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen:
+          UIColorName: ""
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.EnglishPractice
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+  EnglishPracticeTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AppTests
+    dependencies:
+      - target: EnglishPractice
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.EnglishPracticeTests
+        GENERATE_INFOPLIST_FILE: YES
+  EnglishPracticeUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: AppUITests
+    dependencies:
+      - target: EnglishPractice
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.EnglishPracticeUITests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: EnglishPractice
+schemes:
+  EnglishPractice:
+    build:
+      targets:
+        EnglishPractice: all
+    test:
+      targets:
+        - EnglishPracticeTests
+        - EnglishPracticeUITests
