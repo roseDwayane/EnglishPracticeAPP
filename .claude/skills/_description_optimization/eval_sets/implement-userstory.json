@@ -1,0 +1,22 @@
+[
+  {"query": "/implement userstory step1 走起", "should_trigger": true},
+  {"query": "幫我寫 User Story — 身為...我想要...以便於...", "should_trigger": true},
+  {"query": "把這個功能需求寫成 BDD scenarios with Gherkin", "should_trigger": true},
+  {"query": "做 INVEST 評分 — 我有 6 個 story 想評估", "should_trigger": true},
+  {"query": "Step 0 跑完了，現在進 Step 1 user story", "should_trigger": true},
+  {"query": "Given-When-Then 驗收條件怎麼寫？幫我把這些 stories 全部寫一遍", "should_trigger": true},
+  {"query": "這個 user story 太大，要不要升級成 Use Case 規格書？", "should_trigger": true},
+  {"query": "寫使用者故事 + 驗收條件 + INVEST", "should_trigger": true},
+  {"query": "我有 step0_three_dim_decomposition.md，下一步呢？", "should_trigger": true},
+  {"query": "produce step1_user_stories.md from the functional requirements", "should_trigger": true},
+  {"query": "幫我做需求拆解，三維分析", "should_trigger": false},
+  {"query": "設計 Bounded Context 和 Aggregate", "should_trigger": false},
+  {"query": "幫我寫 unit test 用 pytest 加 BDD framework like behave", "should_trigger": false},
+  {"query": "幫我估 sprint，這 8 個 story 排成幾 sprint", "should_trigger": false},
+  {"query": "我要 invest in some stocks — 推薦幾支標的", "should_trigger": false},
+  {"query": "故事的開頭怎麼寫吸引人？", "should_trigger": false},
+  {"query": "/research write 開始撰寫論文 introduction", "should_trigger": false},
+  {"query": "幫我跑 onion architecture + framework survey", "should_trigger": false},
+  {"query": "Test Pyramid 設計怎麼分層？", "should_trigger": false},
+  {"query": "幫我設計 DoD 量化指標", "should_trigger": false}
+]

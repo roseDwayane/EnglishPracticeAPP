@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-decompose",
+  "description": "Decompose a research hypothesis into three engineering dimensions (Functional \u00d7 Architecture \u00d7 Process) with Knowledge-base anchoring and three 2D Intuitive Seeds (DDD / DevOps / Agile). Use this skill whenever the user wants to '\u62c6\u9700\u6c42', '\u9700\u6c42\u62c6\u89e3', '\u4e09\u7dad\u5206\u6790', 'decompose a requirement', 'anchor a hypothesis to the Knowledge base', 'turn /research hypothesis into engineering requirements', invokes `/implement decompose` or `/implement new`, asks to 'produce step0_three_dim_decomposition.md', or has just finished `/research` and wants to start engineering. Also trigger on phrases like 'open Step 0 of /implement' or 'Knowledge-anchored requirement analysis'. The skill enforces a Hard Gate (refuses if `20_Knowledge/` is missing) and writes outputs in Traditional Chinese.",
+  "results": [
+    {
+      "query": "\u6211\u8981\u958b\u59cb implement pipeline \u7684 Step 0\uff0c\u505a requirement decomposition",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u9700\u6c42\u62c6\u89e3\uff1a\u6211\u6709\u4e00\u4efd step8_hypothesis_specification.md \u60f3\u62c6\u6210 functional / architecture / process \u4e09\u7dad",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u505a Knowledge anchor \u2014 \u628a hypothesis \u5c0d\u5230 20_Knowledge/ \u7684\u5361",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Step 0 of the implement family \u2014 three-dimensional analysis with 2D Intuitive Seeds",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "decompose this requirement into the three engineering dimensions",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5f9e research \u8dd1\u5b8c\u4e86\uff0c\u73fe\u5728\u9032\u5de5\u7a0b\uff1b\u5148\u628a\u9700\u6c42\u62c6\u89e3\u4e00\u4e0b",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement decompose \u628a\u9019\u500b hypothesis \u62c6\u6210\u4e09\u7dad\u5ea6",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u8981\u7522 step0_three_dim_decomposition.md",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u4e09\u7dad\u5206\u6790 + 2D \u76f4\u89ba\u7a2e\u5b50",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb User Story",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u8a2d\u8a08 Bounded Context \u548c Aggregate Root",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u505a framework survey + onion architecture",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "SDLC 5 \u968e\u6bb5 \u00d7 DoD \u77e9\u9663\u600e\u9ebc\u5beb\uff1f",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u628a\u9019\u500b\u9700\u6c42anchored \u5230 Knowledge base\uff0c\u7136\u5f8c\u62c6\u6210 functional/architecture/process",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/research init \u65b0\u7684 literature review",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u628a\u9019\u500b PDF \u6458\u8981\u62c6\u6210\u4e09\u6bb5",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "/journal blueprint \u898f\u5283\u8ad6\u6587\u7ae0\u7bc0\u7d50\u69cb",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u7684\u7a0b\u5f0f\u78bc\u8981 refactor \u4e09\u7dad\u9663\u5217\u7684\u8cc7\u6599\u7d50\u69cb",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u9700\u6c42\u5206\u6790\u7684\u65b9\u6cd5\u8ad6\u6709\u54ea\u4e9b\uff1f\u7406\u8ad6\u4ecb\u7d39\u4e00\u4e0b",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u4e09\u7dad CNN \u6a21\u578b\u600e\u9ebc\u8a2d\u8a08",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

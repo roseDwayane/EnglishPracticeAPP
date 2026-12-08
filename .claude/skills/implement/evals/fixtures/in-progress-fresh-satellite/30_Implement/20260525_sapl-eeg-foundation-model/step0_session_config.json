@@ -1,0 +1,55 @@
+{
+  "session_id": "20260525_sapl-eeg-foundation-model",
+  "created": "2026-05-25",
+  "pipeline": "/implement",
+  "current_step": 0,
+  "current_step_name": "decompose",
+  "next_checkpoint": "CP1",
+  "status": "awaiting_cp1_approval",
+
+  "upstream": {
+    "research_session": "10_Research/20260510_eeg-to-language-decoding-sota",
+    "hypothesis_file": "10_Research/20260510_eeg-to-language-decoding-sota/step8_hypothesis_specification.md",
+    "selected_gap": "GAP_001",
+    "primary_hypothesis_id": "H1",
+    "hypothesis_summary": "SAPL-EEG (Speech-Aligned Population-scale EEG-Language model), a ~150M-param Transformer foundation model pretrained jointly via (i) phoneme-onset-aligned masked spectrogram modeling, (ii) subject-adversarial domain-invariant loss, (iii) EEG-text CLIP-style contrastive alignment on a 1.5M-sample multi-corpus union, will exceed best baseline (max of LaBraM-FT, NeuroLM-FT, CBraMod-FT, DeWave, EEG2TEXT) on cross-subject open-vocabulary BLEU-1 by >= 4 percentage points."
+  },
+
+  "knowledge_anchor": {
+    "scope_file": "20_Knowledge/40-Body/B04_LEM_system.md",
+    "scope_type": "Body (40-Body)",
+    "scope_id": "B04_LEM_system",
+    "scope_title": "LEM System MOC - Large EEG Model as a 3D Operational System",
+    "relevance_to_hypothesis": "B04 frames the LEM domain as a 7-module body (A Data / B Tokenizer / C Pretraining Objective / D Channel Flexibility / E Post-Pretraining Deployment / F Evaluation / G Backbone). SAPL-EEG is a concrete instantiation that touches Modules A (1.5M multi-corpus union), C (3 joint objectives), D (variable-channel adapters), E (held-out fine-tuning), and F (cross-subject BLEU + ablation + generalization). The hypothesis directly attacks two of B04's diagnosed broken feedback loops: #1 F->C (evaluation -> pretraining recipe, GAP_001 in Knowledge) and #3 E->A/C (deployment -> pretraining, cross-subject shift). Cross-domain import rule applies: borrow LLM/LSM/LVM modules wherever possible (CLIP contrastive, GRL subject-adversarial, MAE-style masking, register tokens).",
+    "anchored_modules": ["A", "C", "D", "E", "F"],
+    "anchored_feedback_loops": ["#1 F->C", "#3 E->A/C", "#5 F->D"],
+    "anchored_cross_domain_rows": [1, 4, 5]
+  },
+
+  "three_dimensions": {
+    "functional": "What the system DOES (user-visible behavior)",
+    "architecture": "How the system is STRUCTURED (components, layers, boundaries)",
+    "process": "How the system is BUILT (lifecycle, cadence, feedback)"
+  },
+
+  "two_d_intuitive_seeds": {
+    "ddd_seed_id": "seed_ddd_functional_x_architecture",
+    "devops_seed_id": "seed_devops_architecture_x_process",
+    "agile_seed_id": "seed_agile_functional_x_process"
+  },
+
+  "downstream_refinement": {
+    "ddd_seed_refined_by": "Step 3 implement-ddd",
+    "devops_seed_refined_by": "Step 5 implement-devops",
+    "agile_seed_refined_by": "Step 6 implement-agile"
+  },
+
+  "human_checkpoints": {
+    "CP1": {
+      "name": "Decomposition + Seeds approval",
+      "gates": "Step 1 (User Stories)",
+      "status": "PENDING",
+      "review_artifact": "step0_requirement_decomposition.md"
+    }
+  }
+}

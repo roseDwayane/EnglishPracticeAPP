@@ -1,0 +1,114 @@
+{
+  "skill_name": "journal-init",
+  "evals": [
+    {
+      "id": 0,
+      "name": "happy-path-aei-known-journal",
+      "prompt": "我的 Research session 在 0_Research/，Algorithm session 在 Algorithm/20260104_multimodal-social-interaction/。我想把這篇論文投 Advanced Engineering Informatics。幫我開啟 journal writing session。",
+      "expected_output": "Session folder with fully populated step0_session_config.json matching the AEI cheatsheet. All 15 upstream artifacts resolved. critical_missing empty. User gets a concise summary and next-step pointer.",
+      "assertions": [
+        {"id": "A0-1", "text": "step0_session_config.json exists in session folder"},
+        {"id": "A0-2", "text": "Config target_journal == 'Advanced Engineering Informatics' and publisher == 'Elsevier'"},
+        {"id": "A0-3", "text": "Config word_limit == 8000 and citation_style uses elsarticle-num"},
+        {"id": "A0-4", "text": "Config section_structure contains all 7 sections (Abstract..Conclusion)"},
+        {"id": "A0-5", "text": "Config writing_order matches default Methods-first order"},
+        {"id": "A0-6", "text": "All 9 from_research artifacts resolved to non-null paths"},
+        {"id": "A0-7", "text": "All from_algorithm artifacts (incl. figures_dir) resolved to non-null paths"},
+        {"id": "A0-8", "text": "artifacts.critical_missing is an empty array"},
+        {"id": "A0-9", "text": "current_step == 0 and review_round == 0"},
+        {"id": "A0-10", "text": "Paths stored relative to project root (no absolute /Users/... paths)"}
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "missing-critical-artifacts",
+      "prompt": "Start a new journal session. Research at FakeResearch/, Algorithm at FakeAlgo/partial-session/. Target journal: IEEE TNSRE. The folders are sparse. Proceed anyway and warn me about what's missing.",
+      "expected_output": "Session created with IEEE TNSRE specs from cheatsheet. critical_missing populated with each missing critical artifact, each with path_checked and suggested_command. User explicitly warned.",
+      "assertions": [
+        {"id": "A1-1", "text": "step0_session_config.json exists"},
+        {"id": "A1-2", "text": "Config target_journal references IEEE TNSRE and publisher == 'IEEE'"},
+        {"id": "A1-3", "text": "Config template references 'IEEEtran' and citation_style == 'IEEEtran'"},
+        {"id": "A1-4", "text": "artifacts.critical_missing is non-empty"},
+        {"id": "A1-5", "text": "critical_missing includes sota_review, gap_analysis, hypothesis"},
+        {"id": "A1-6", "text": "critical_missing includes ablation_matrix, analysis_summary, figure_catalog, experiment_report"},
+        {"id": "A1-7", "text": "Each critical_missing entry has path_checked field"},
+        {"id": "A1-8", "text": "Each critical_missing entry has suggested_command field"},
+        {"id": "A1-9", "text": "Present artifacts (references_bib, architecture_spec) are resolved to non-null paths"},
+        {"id": "A1-10", "text": "Summary explicitly warns user about missing artifacts"}
+      ],
+      "files": ["FakeResearch/step4_references.bib", "FakeAlgo/partial-session/step1_architecture_spec.md"]
+    },
+    {
+      "id": 2,
+      "name": "unknown-journal-fallback",
+      "prompt": "Initialize journal session. Research: 0_Research/. Algorithm: Algorithm/20260104_multimodal-social-interaction/. I want to submit to 'Computers in Biology and Medicine' — not in your list.",
+      "expected_output": "Session created. Journal specs either pulled from step8_journal_recommendations.md, WebSearched, or flagged as unknown with explicit warnings. No silent fabrication.",
+      "assertions": [
+        {"id": "A2-1", "text": "step0_session_config.json exists"},
+        {"id": "A2-2", "text": "Config target_journal == 'Computers in Biology and Medicine'"},
+        {"id": "A2-3", "text": "All 9 from_research artifacts resolved"},
+        {"id": "A2-4", "text": "All from_algorithm artifacts resolved"},
+        {"id": "A2-5", "text": "artifacts.critical_missing is empty"},
+        {"id": "A2-6", "text": "publisher populated correctly or null with warning (not silently wrong)"},
+        {"id": "A2-7", "text": "word_limit plausible (6000-9000) or null with warning"},
+        {"id": "A2-8", "text": "Warning recorded if any journal field is unknown"},
+        {"id": "A2-9", "text": "Summary explains where journal specs came from"},
+        {"id": "A2-10", "text": "No silent fabrication of journal specs"}
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "import-mode-existing-manuscript",
+      "prompt": "I already have a partial draft at 8_Manuscript/ with intro.tex, methods.tex, and a top-level main.tex. Research at 0_Research/, Algorithm at Algorithm/20260104_multimodal-social-interaction/. Target: AEI. Initialize a new journal session that recognizes my existing draft.",
+      "expected_output": "Session config has import_mode == 'import' (not 'fresh'). artifacts.from_existing_draft.detected_files lists the .tex files found. User is told that journal-blueprint will run a reconciliation phase against the existing draft.",
+      "assertions": [
+        {"id": "A3-1", "text": "step0_session_config.json exists with schema_version == '1.0'"},
+        {"id": "A3-2", "text": "Top-level field import_mode == 'import' (NOT 'fresh')"},
+        {"id": "A3-3", "text": "artifacts.from_existing_draft is an object (not null)"},
+        {"id": "A3-4", "text": "artifacts.from_existing_draft.detected_files is non-empty list including the .tex files"},
+        {"id": "A3-5", "text": "Each detected_files entry has path and either size or marker_hits field"},
+        {"id": "A3-6", "text": "Summary explicitly mentions import mode and that blueprint will reconcile"},
+        {"id": "A3-7", "text": "No legacy step2_mode field is written (canonical placement is top-level import_mode)"},
+        {"id": "A3-8", "text": "Detection considers both .tex (LaTeX markers) and .md (Markdown+math markers) files"}
+      ],
+      "files": ["8_Manuscript/main.tex", "8_Manuscript/intro.tex", "8_Manuscript/methods.tex"]
+    },
+    {
+      "id": 4,
+      "name": "missing-format-checker-skill",
+      "prompt": "Initialize a journal session. Research at 0_Research/, Algorithm at Algorithm/20260104_multimodal-social-interaction/. Target: NeuroImage.",
+      "expected_output": "Session created with NeuroImage specs. format_checker_skill set to 'neuroimage-checker' from cheatsheet, but probe finds no matching skill folder under .claude/skills/. Config records format_checker_status == 'missing'. User is told to either run /skill-creator or that journal-finalize will block until the checker exists.",
+      "assertions": [
+        {"id": "A4-1", "text": "step0_session_config.json exists with schema_version == '1.0'"},
+        {"id": "A4-2", "text": "Config target_journal == 'NeuroImage' and citation_style == 'elsarticle-num'"},
+        {"id": "A4-3", "text": "format_checker_skill == 'neuroimage-checker'"},
+        {"id": "A4-4", "text": "format_checker_status == 'missing' (probed, not assumed)"},
+        {"id": "A4-5", "text": "format_checker_path is null OR points to a non-existent path with a warning"},
+        {"id": "A4-6", "text": "Summary explicitly warns that the format-checker skill does not exist yet"},
+        {"id": "A4-7", "text": "Summary mentions /skill-creator as the producer command and aei-checker as the reference template"},
+        {"id": "A4-8", "text": "Summary notes that journal-finalize Step 6f will block until the checker is authored"},
+        {"id": "A4-9", "text": "Conversely, when target == AEI, format_checker_status == 'present' (sanity check that probe works both ways)"}
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "re-init-existing-session",
+      "prompt": "我之前已經開過 journal session 在 Journal/20260415_fuzzy-gating-eeg-gaze-social/，現在我重新跑 journal-init，slug 一樣。請正確處理。",
+      "expected_output": "Skill detects the existing session and presents 4 options (resume / refresh / re-init / new-slug) instead of silently overwriting. If the user chose re-init, the old config is backed up to step0_session_config.json.bak.{ISO} before the new write.",
+      "assertions": [
+        {"id": "A5-1", "text": "Skill does NOT silently overwrite the existing step0_session_config.json"},
+        {"id": "A5-2", "text": "User is shown the 4 options: resume, refresh, re-init, new-slug"},
+        {"id": "A5-3", "text": "Re-init option creates a backup file matching pattern step0_session_config.json.bak.* before writing the new config"},
+        {"id": "A5-4", "text": "Backup filename includes an ISO-8601 timestamp (e.g., .bak.2026-04-23T10-30-00)"},
+        {"id": "A5-5", "text": "Refresh option preserves existing top-level fields like current_step, step{N}_completed_at, pipeline_verdict, and only updates artifact entries + journal spec"},
+        {"id": "A5-6", "text": "New-slug option asks for a new session folder name and does not touch the original folder"},
+        {"id": "A5-7", "text": "Resume option exits without modifying any files and tells the user which step to run next"},
+        {"id": "A5-8", "text": "After the chosen action, schema_version field is present and equals '1.0'"}
+      ],
+      "files": ["Journal/20260415_fuzzy-gating-eeg-gaze-social/step0_session_config.json"]
+    }
+  ]
+}

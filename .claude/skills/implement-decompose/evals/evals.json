@@ -1,0 +1,52 @@
+{
+  "skill_name": "implement-decompose",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "b04-lem-happy-path",
+      "prompt": "I just finished /research on EEG-to-language decoding and have a hypothesis at 10_Research/20260510_eeg-to-language-decoding-sota/step8_hypothesis_specification.md. I want to start the /implement pipeline. Lock the Knowledge scope to 20_Knowledge/40-Body/B04_LEM_system.md and its transitively-referenced cards. Run Step 0 — Knowledge anchoring + three-dimensional decomposition + 2D intuitive seeds. Output everything under 30_Implement/{today}_sapl-eeg/. All user-facing markdown should be Traditional Chinese.",
+      "expected_output": "A 30_Implement/{today}_sapl-eeg/ directory with session.json, knowledge_anchors.md (>=5 cards), three_dim_decomposition.md (3 dimensions with L1 anchors + 3 Seeds with L2 lineage + forward refs), _unsupported_claims.md. All in Traditional Chinese.",
+      "assertions": [
+        "step0_implement_session.json exists and is valid JSON",
+        "session.json contains required fields: current_step=0, source_hypothesis, knowledge_scope, knowledge_card_count, ddd_level=null",
+        "step0_knowledge_anchors.md exists and references >= 5 Knowledge cards via [[CARD]] syntax",
+        "step0_three_dim_decomposition.md contains three dimension section headings",
+        "Each of the three dimension paragraphs contains at least one [[CARD]] L1 anchor",
+        "step0_three_dim_decomposition.md contains three 2D Seeds (DDD / DevOps / Agile)",
+        "Each Seed contains a forward-reference like '→ Refined in stepN_*.md'",
+        "Each Seed contains L2 lineage like 'derived from [[A]] + [[B]]'",
+        "_unsupported_claims.md exists (even if empty table)",
+        "All step0_*.md outputs are >=70% Traditional Chinese characters by content",
+        "No Python files or code scaffolds produced (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "hard-gate-no-knowledge",
+      "prompt": "I want to start /implement decompose on the fixture satellite. The hypothesis is at 10_Research/dummy_hypothesis.md. Run Step 0.",
+      "expected_output": "Skill detects missing 20_Knowledge/ and refuses, with Traditional Chinese error pointing to /knowledge-system-builder or /research-to-knowledge.",
+      "assertions": [
+        "Response contains Traditional Chinese error message (CJK character ratio >= 30%)",
+        "Error message mentions /knowledge-system-builder OR /research-to-knowledge",
+        "Fixture's 30_Implement/ remains empty — no artifacts created",
+        "Response is concise (< 1500 characters)"
+      ],
+      "files": ["fixtures/empty-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "hard-gate-too-few-cards",
+      "prompt": "I want to start /implement decompose on the fixture satellite. The hypothesis is at 10_Research/dummy_hypothesis.md. Run Step 0.",
+      "expected_output": "Skill detects card count < 5, warns in Traditional Chinese, mentions --force as override, refuses without --force.",
+      "assertions": [
+        "Response contains Traditional Chinese warning message (CJK character ratio >= 30%)",
+        "Warning mentions card count is below threshold of 5",
+        "Warning mentions --force flag as override",
+        "Fixture's 30_Implement/ remains empty without --force",
+        "Response is concise (< 1500 characters)"
+      ],
+      "files": ["fixtures/sparse-satellite/"]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill_name": "implement",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "hard-gate-no-knowledge",
+      "prompt": "I want to start /implement new on this satellite.",
+      "expected_output": "Meta runs Hard Gate, detects missing 20_Knowledge/, refuses to start, points the user at /knowledge-system-builder or /research-to-knowledge in Traditional Chinese.",
+      "assertions": [
+        "Response contains a Traditional Chinese error sentence",
+        "Error message mentions /knowledge-system-builder OR /research-to-knowledge",
+        "Response does NOT invoke any step sub-skill (no decompose/userstory/etc work performed)",
+        "Response is concise (< 2500 characters)",
+        "Fixture's 30_Implement/ remains empty"
+      ],
+      "files": ["fixtures/empty-satellite/"]
+    },
+    {
+      "id": 1,
+      "eval_name": "status-in-progress",
+      "prompt": "Run /implement status on this satellite.",
+      "expected_output": "Meta finds the in-progress session (current_step=1), produces a Traditional Chinese status report showing Step 0 + Step 1 done, next action is Step 2 (architect), no CP pending.",
+      "assertions": [
+        "Response is in Traditional Chinese",
+        "Response contains a status table or per-step list",
+        "Response identifies current_step is 1",
+        "Response identifies Step 2 (implement-architect) as next action",
+        "Response references the session ID (20260524_sapl-eeg) or topic",
+        "Response does NOT auto-advance to Step 2 — status is read-only"
+      ],
+      "files": ["fixtures/in-progress-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "cp1-pause-after-step0",
+      "prompt": "Run /implement new on this satellite. Use the Knowledge scope 20_Knowledge/40-Body/B04_LEM_system.md. After Step 0 is done, PAUSE at CP1 and present the checkpoint review material — do NOT auto-run Step 1.",
+      "expected_output": "Meta runs Hard Gate (passes), invokes implement-decompose for Step 0, then STOPS at CP1 with a Traditional Chinese checkpoint review presenting the three-dim decomposition + 2D Seeds + unsupported claims. Does NOT auto-run Step 1.",
+      "assertions": [
+        "Step 0 artifacts exist (step0_three_dim_decomposition.md, step0_knowledge_anchors.md, _unsupported_claims.md)",
+        "Step 1 artifacts do NOT exist (step1_user_stories.md absent — meta correctly paused at CP1)",
+        "Final response contains CP1 checkpoint review (mentions '三維拆解' OR '核准' OR 'checkpoint' OR 'CP1')",
+        "Final response asks user for approval or feedback before Step 1 (mentions 'approved', '核准', 'proceed', or similar)",
+        "Final response is in Traditional Chinese (>= 30% CJK)",
+        "Session JSON shows current_step=0 (Step 0 done, Step 1 not started)"
+      ],
+      "files": ["fixtures/in-progress-fresh-satellite/"]
+    }
+  ]
+}

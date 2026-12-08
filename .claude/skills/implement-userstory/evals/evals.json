@@ -1,0 +1,52 @@
+{
+  "skill_name": "implement-userstory",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "continue-from-decompose",
+      "prompt": "I just finished Step 0 (implement-decompose) on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 1 — produce step1_user_stories.md with INVEST scoring and Gherkin scenarios for each story. Output everything in Traditional Chinese.",
+      "expected_output": "step1_user_stories.md with 3-10 User Stories, each containing: 身為/我想要/以便於 template with L1 [[CARD]] anchors on user + value, 1-3 Gherkin scenarios with measurable Then clauses, 6-row INVEST scoring table with rationale. Possibly step1_use_cases.md if any story has S<=2 or E<=2. Session JSON updated with current_step=1.",
+      "assertions": [
+        "step1_user_stories.md exists",
+        "step1_user_stories.md contains 3-10 stories (counted via 'Story N' headings)",
+        "Each story contains 身為/我想要/以便於 template",
+        "Each story's 目標使用者 (As a) slot has at least one [[CARD]] anchor",
+        "Each story's 以便於 (value) slot has at least one [[CARD]] anchor",
+        "Each story has at least one Given-When-Then scenario",
+        "Each story has a 6-row INVEST table with scores 0-5",
+        "step0_implement_session.json updated to current_step=1 with step1_story_count and step1_escalated_use_cases fields",
+        "All step1_*.md outputs >= 30% Traditional Chinese characters",
+        "No Python files or scaffolds produced (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "invest-trigger-use-case",
+      "prompt": "I just finished Step 0 on the megaproject fixture at 30_Implement/20260524_megaproject/. Please run Step 1. Output Traditional Chinese.",
+      "expected_output": "step1_user_stories.md with stories, AND step1_use_cases.md MUST be created because the deliberately oversized requirement should make multiple stories score S<=2 or E<=2. Session JSON shows step1_escalated_use_cases >= 1.",
+      "assertions": [
+        "step1_user_stories.md exists",
+        "step1_use_cases.md MUST exist (oversized requirement should trigger escalation)",
+        "step1_use_cases.md contains at least one Use Case with 主要流程 (Main Flow), 例外流程 (Exception Flow), 預估拆解 sections",
+        "At least one story in step1_user_stories.md has S <= 2 OR E <= 2 in its INVEST table",
+        "step0_implement_session.json updated with step1_escalated_use_cases >= 1",
+        "All outputs >= 30% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/oversized-story-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step0",
+      "prompt": "Run Step 1 on the satellite at 30_Implement/20260524_empty/.",
+      "expected_output": "Skill detects missing step0_three_dim_decomposition.md and refuses with a Traditional Chinese error pointing to /implement decompose. No step1_*.md created.",
+      "assertions": [
+        "Response contains Traditional Chinese error message (CJK ratio >= 30%)",
+        "Error message mentions /implement decompose OR Step 0 OR step0_three_dim_decomposition",
+        "Fixture's 30_Implement/20260524_empty/ contains NO step1_*.md files",
+        "Response is concise (< 1500 characters)"
+      ],
+      "files": ["fixtures/no-step0-satellite/"]
+    }
+  ]
+}

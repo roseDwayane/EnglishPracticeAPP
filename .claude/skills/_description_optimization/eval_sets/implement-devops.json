@@ -1,0 +1,22 @@
+[
+  {"query": "/implement devops step 5 — Test Pyramid + CI/CD 設計", "should_trigger": true},
+  {"query": "做 per onion layer 的 Test Pyramid — Domain pure unit / Application mocked / Adapter integration", "should_trigger": true},
+  {"query": "幫我規劃 CI/CD pipeline + 部署策略 — blue-green 還是 canary？", "should_trigger": true},
+  {"query": "Step 4 SDLC 跑完，下一步 DevOps", "should_trigger": true},
+  {"query": "設計 health metrics — MTTR 跟 SLA 閾值要設多少？", "should_trigger": true},
+  {"query": "DORA 4 個 key metrics 怎麼套到我這個專案", "should_trigger": true},
+  {"query": "幫我選 trunk-based / GitFlow / blue-green / canary 一個 deployment strategy", "should_trigger": true},
+  {"query": "produce step5_devops_strategy.md with Test Pyramid + CI/CD + health metrics", "should_trigger": true},
+  {"query": "測試金字塔該怎麼跟 onion 4 層對齊？", "should_trigger": true},
+  {"query": "幫我設計部署策略 + 健康度指標基線", "should_trigger": true},
+  {"query": "幫我做 SDLC 5 階段 DoD 矩陣", "should_trigger": false},
+  {"query": "排 sprint plan — 8 個 story 排成幾 sprint", "should_trigger": false},
+  {"query": "做 DDD bounded context 設計", "should_trigger": false},
+  {"query": "幫我寫 user story + INVEST", "should_trigger": false},
+  {"query": "Docker container 怎麼設定 multi-stage build", "should_trigger": false},
+  {"query": "我要寫 pytest fixture for integration tests", "should_trigger": false},
+  {"query": "DevOps 是什麼？簡單介紹一下", "should_trigger": false},
+  {"query": "幫我 deploy Streamlit app — 推薦哪個平台", "should_trigger": false},
+  {"query": "Kubernetes 跟 Docker Swarm 比較", "should_trigger": false},
+  {"query": "幫我做 framework survey + onion architecture", "should_trigger": false}
+]

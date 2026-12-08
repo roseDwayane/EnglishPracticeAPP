@@ -1,0 +1,127 @@
+{
+  "skill_name": "research-init",
+  "evals": [
+    {
+      "id": 0,
+      "name": "biomedical-direct-topic",
+      "prompt": "research-init EEG-based neurofeedback for ADHD treatment in children",
+      "expected_output": "Session folder created under 10_Research/ with step0_session_config.json and step1_search_queries.md. PICO framework correctly identifies children with ADHD as population, EEG neurofeedback as intervention. 5 search queries with varied strategies and rationale. Bilingual output. Checkpoint 1 presented for review.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "session_folder_created",
+          "type": "file_exists",
+          "description": "A 10_Research/*_eeg-* folder exists with the correct naming convention"
+        },
+        {
+          "name": "session_config_valid_json",
+          "type": "file_content",
+          "description": "step0_session_config.json exists and is valid JSON with session_id, topic, timestamp, current_step, and pico fields"
+        },
+        {
+          "name": "pico_has_all_components",
+          "type": "content_check",
+          "description": "PICO includes population (children/ADHD), intervention (EEG/neurofeedback), comparison, outcome, setting, and timeframe"
+        },
+        {
+          "name": "five_queries_with_rationale",
+          "type": "content_check",
+          "description": "Exactly 5 search queries exist, each with a strategy label and one-line rationale"
+        },
+        {
+          "name": "query_diversity",
+          "type": "content_check",
+          "description": "Queries cover different strategies: core terms, synonyms/MeSH, mechanism, methodology, cross-disciplinary"
+        },
+        {
+          "name": "search_queries_md_exists",
+          "type": "file_exists",
+          "description": "step1_search_queries.md exists with PICO table and all queries formatted readably"
+        },
+        {
+          "name": "bilingual_output",
+          "type": "content_check",
+          "description": "step1_search_queries.md contains both English and Traditional Chinese text"
+        },
+        {
+          "name": "checkpoint_presented",
+          "type": "conversation_check",
+          "description": "The response explicitly asks the user to review and greenlight (Checkpoint 1)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "topic-recommendation-mode",
+      "prompt": "最近有什麼重大的科學突破值得深入研究嗎？幫我推薦一個主題然後設定好研究架構",
+      "expected_output": "Claude should use WebSearch to find recent breakthroughs, suggest 2-3 topics framed as academic research questions, then after user picks one (simulate picking the first), generate full PICO + queries output.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "websearch_used",
+          "type": "tool_check",
+          "description": "WebSearch is used to find recent scientific breakthroughs"
+        },
+        {
+          "name": "topics_recommended",
+          "type": "conversation_check",
+          "description": "2-3 research topics are presented as academic research questions with rationale"
+        },
+        {
+          "name": "session_config_created",
+          "type": "file_exists",
+          "description": "step0_session_config.json is created after topic selection"
+        },
+        {
+          "name": "pico_framework_complete",
+          "type": "content_check",
+          "description": "PICO framework has all components filled appropriately for the chosen topic"
+        },
+        {
+          "name": "five_queries_generated",
+          "type": "content_check",
+          "description": "5 search queries with varied strategies and rationale are generated"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "non-biomedical-topic-chinese",
+      "prompt": "research-init 大型語言模型在程式碼自動修復的應用",
+      "expected_output": "PICO adapted for CS/engineering context — Population becomes 'software systems/codebases', Intervention is 'LLM-based automated program repair'. Queries should target both NLP/SE venues. Session folder and files created. Bilingual output.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "pico_adapted_for_cs",
+          "type": "content_check",
+          "description": "PICO is adapted for non-biomedical context — population is not clinical, terms are appropriate for CS/SE"
+        },
+        {
+          "name": "session_config_valid",
+          "type": "file_content",
+          "description": "step0_session_config.json is valid JSON with all required fields"
+        },
+        {
+          "name": "queries_target_cs_venues",
+          "type": "content_check",
+          "description": "Search queries reference CS-relevant terms (arxiv, software engineering, program repair, LLM, etc.)"
+        },
+        {
+          "name": "chinese_input_handled",
+          "type": "content_check",
+          "description": "Chinese topic input is processed correctly — query strings are in English for academic databases"
+        },
+        {
+          "name": "bilingual_output",
+          "type": "content_check",
+          "description": "Both step0 and step1 files contain bilingual content"
+        },
+        {
+          "name": "checkpoint_presented",
+          "type": "conversation_check",
+          "description": "Checkpoint 1 review is presented to user"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {"query": "/implement architect step 2 設計系統架構", "should_trigger": true},
+  {"query": "幫我做 framework survey — 先 WebSearch 找 top 5 框架，再對應到 onion", "should_trigger": true},
+  {"query": "Step 1 user stories 寫完了，現在要 onion architecture 設計", "should_trigger": true},
+  {"query": "我有 EEG-to-language 專案要決定用 PyTorch Lightning 還是 HuggingFace 之類的，幫我做 framework 選型 + 洋蔥架構分層", "should_trigger": true},
+  {"query": "我要做依賴法則檢查 + 拔除插頭測試", "should_trigger": true},
+  {"query": "Clean Architecture 分層 + framework alignment", "should_trigger": true},
+  {"query": "Onion Architecture 設計 + dependency rule check", "should_trigger": true},
+  {"query": "我這個 Django 專案要重構成 onion 4 層，幫我規劃", "should_trigger": true},
+  {"query": "produce step2_framework_survey.md and step2_architecture_layers.md", "should_trigger": true},
+  {"query": "我已經完成 step1，接下來呢？", "should_trigger": true},
+  {"query": "幫我設計 Bounded Context", "should_trigger": false},
+  {"query": "幫我寫 user stories", "should_trigger": false},
+  {"query": "做需求拆解 — 三維分析", "should_trigger": false},
+  {"query": "幫我比較 PyTorch 跟 TensorFlow 哪個適合 — 寫一個 benchmark report", "should_trigger": false},
+  {"query": "/research search PyTorch foundation models in 2025", "should_trigger": false},
+  {"query": "幫我寫 dockerfile 部署到 production", "should_trigger": false},
+  {"query": "我要 deploy Django app — CI/CD pipeline 怎麼設？", "should_trigger": false},
+  {"query": "幫我重構這段程式碼 split into modules", "should_trigger": false},
+  {"query": "Test Pyramid 設計 per onion layer", "should_trigger": false},
+  {"query": "幫我設計 SDLC 5 階段 DoD", "should_trigger": false}
+]

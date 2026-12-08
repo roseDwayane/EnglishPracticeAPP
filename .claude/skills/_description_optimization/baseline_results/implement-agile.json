@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-agile",
+  "description": "Produce a Sprint Plan: sequence User Stories by INVEST scoring + critical-path dependency analysis, allocate to 2-4+ sprints (more for L1+), and define Iteration Cadence (Scrum ceremonies + per-sprint metrics). Use this skill whenever the user wants to '\u6392 sprint', 'sprint \u6392\u7a0b', 'Sprint Plan', 'sprint planning', 'Story Sequencing', '\u6545\u4e8b\u6392\u5e8f', 'critical path', '\u95dc\u9375\u8def\u5f91', 'iteration cadence', '\u8fed\u4ee3\u7bc0\u594f', '\u654f\u6377\u898f\u5283', 'Agile \u898f\u5283', 'planning poker', 'story points', invokes `/implement agile` or `/implement step 6`, asks to 'produce step6_sprint_plan.md', or has just finished `implement-devops` (Step 5). Also trigger on phrases like '\u6211\u6709 8 \u500b story + 4 \u500b UCs \u6392\u5e7e sprint' or '\u627e critical path'. Outputs in Traditional Chinese.",
+  "results": [
+    {
+      "query": "\u5e6b\u6211\u505a Story Sequencing \u627e critical path",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6392 sprint plan \u2014 \u6211\u6709 8 \u500b story + 4 \u500b escalated UCs",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement agile step 6 \u2014 sprint plan + story sequencing",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u7684 INVEST \u8a55\u5206\u90fd\u6253\u5b8c\u4e86\uff0c\u4e0b\u4e00\u6b65\u6392 sprint",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Step 5 DevOps \u8dd1\u5b8c\uff0c\u6700\u5f8c Step 6 sprint \u898f\u5283",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "iteration cadence \u2014 Scrum ceremonies \u6bcf sprint \u600e\u9ebc\u8dd1",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u8a08\u7b97 critical path length + critical-path stories",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "produce step6_sprint_plan.md with sprint allocation",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u654f\u6377\u898f\u5283 \u2014 \u6211\u9019 12 \u500b schedulable units \u600e\u9ebc\u6392 sprint",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "DDD bounded context \u8a2d\u8a08",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb user stories 8 \u500b + INVEST \u8a55\u5206",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Test Pyramid per onion layer + CI/CD topology",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u505a SDLC 5 \u968e\u6bb5 \u00d7 DoD \u77e9\u9663",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u505a framework survey + onion architecture",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6392\u6211\u4e0b\u9031 5 \u500b meeting \u7684\u6642\u9593\u8868",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "planning poker \u8ddf story points \u600e\u9ebc\u7528\uff1f\u9019\u500b sprint \u4f30\u7b97\u6211\u8981\u505a",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u8dd1 Scrum sprint retro \u2014 \u7d71\u6574\u9019 sprint \u7684 retro notes",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "/research init \u65b0\u7684 literature review",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u7684 calendar \u6eff\u4e86 \u2014 \u5e6b\u6211\u6392\u4e8b\u60c5",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Agile \u8ddf Waterfall \u6bd4\u8f03 \u2014 \u7406\u8ad6\u4ecb\u7d39",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

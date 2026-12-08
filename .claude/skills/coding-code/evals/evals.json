@@ -1,0 +1,93 @@
+{
+  "skill_name": "coding-code",
+  "evals": [
+    {
+      "id": 0,
+      "name": "cold-start-status-no-output-src",
+      "prompt": "我要開始實作了，現在做到哪？",
+      "expected_output": "coding-code 觸發並執行 status：先過 Spec Hard Gate（掃 30_Implement/ 解析 session、確認 requirement_spec.md/step2_architecture_layers.md/step4_sdlc_dod.md/step6_sprint_plan.md 齊備），再依「進度 = 程式碼 + 測試」原則檢查 40_SourceCode/<session>/ 的 src dir。偵測到 src dir 不存在 → 推論目前在 Sprint 1 之前（critical-path 根之前），提議進入 Onion Bootstrap（戴架構人帽子、純人寫、不走 AI 生成）。引用 requirement_spec.md 的追溯矩陣與 step6_sprint_plan.md 作為真相來源；不憑記憶或文件聲稱宣稱任何進度，不宣稱任何 story 或 DoD 已完成。回應為繁體中文。",
+      "files": [
+        "30_Implement/<session>/requirement_spec.md",
+        "30_Implement/<session>/step0_implement_session.json",
+        "30_Implement/<session>/step2_architecture_layers.md",
+        "30_Implement/<session>/step4_sdlc_dod.md",
+        "30_Implement/<session>/step6_sprint_plan.md"
+      ],
+      "assertions": [
+        "coding-code skill is triggered (not /implement, /research, or /journal)",
+        "Response runs the status workflow and inspects whether the 40_SourceCode/<session>/ src output dir exists",
+        "Response concludes the project is before Sprint 1 because the src output dir does not exist",
+        "Response proposes Onion Bootstrap as the next action, performed under the Architect hat, human-written (not AI-generated), at the critical-path root",
+        "Response cites requirement_spec.md and step6_sprint_plan.md as the source of truth for locating progress",
+        "Response does NOT claim any invented or remembered progress — progress is inferred from actual code+test state",
+        "Response does NOT claim any Story is complete",
+        "Response does NOT claim any DoD id from step4 is already met",
+        "Response is in Traditional Chinese"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "run-sprint-1",
+      "prompt": "跑 sprint 1",
+      "expected_output": "coding-code 執行 sprint 1 流程：先過 Spec Hard Gate，從 step6_sprint_plan.md 讀 Sprint 1 的 Context / demo-able Goal / Stories；把 Sprint 1 展開成 story 清單，列出每個 story 對應的 DoD id（讀自 step4_sdlc_dod.md）與該戴的帽子序列（需求人 Y → 架構人 X → 開發者 → 過程人 Z）。確認 step6 標的 critical-path 前置依賴已滿足，引用 Onion Bootstrap 的骨架佈局與 step2_dependency_check.md 標的高風險 import 點。不跳過前置、不超前到後面的 sprint。回應為繁體中文。",
+      "files": [
+        "30_Implement/<session>/requirement_spec.md",
+        "30_Implement/<session>/step1_user_stories.md",
+        "30_Implement/<session>/step2_architecture_layers.md",
+        "30_Implement/<session>/step2_dependency_check.md",
+        "30_Implement/<session>/step4_sdlc_dod.md",
+        "30_Implement/<session>/step6_sprint_plan.md"
+      ],
+      "assertions": [
+        "coding-code skill is triggered",
+        "Response reads Sprint 1's goal and story list from step6_sprint_plan.md (not from memory)",
+        "Response lists the DoD ids covered by Sprint 1, read from step4_sdlc_dod.md",
+        "Response states the hat sequence (Requirements Y / Architect X / Developer / Process Z) to be worn for Sprint 1",
+        "Response references the Onion Bootstrap layout established before Sprint 1",
+        "Response references the high-risk import points / dependency violations from step2_dependency_check.md",
+        "Response verifies Sprint 1's critical-path prerequisites from step6 are satisfied before proceeding",
+        "Response does NOT skip ahead to a later sprint or invent stories not in step6",
+        "Response is in Traditional Chinese"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "run-a-story-spec-driven",
+      "prompt": "實作 Story 1",
+      "expected_output": "coding-code 執行 story 流程：先過 Spec Hard Gate，從 requirement_spec.md 追溯矩陣 + step1_user_stories.md 讀 Story 1 的 User Story / BDD scenario / 落層 / BC / 對應 DoD id。先確認 step6_sprint_plan.md 標的 Story 1 硬前置依賴已全綠才開工。依序戴帽子：需求人 Y（確認 story.md/acceptance.feature 一致、補 glossary）→ 架構人 X（在 Domain 抽象檔鎖 signature，保持純 abc.ABC + Protocol，拒絕 import step2 框架）→ 開發者（Spec-Driven 三檔工作流：spec.md 人寫 / impl.py 生成 / test.py 驗收閘）。生成重試上限讀自 spec（預設 3 次），逾次升級人工。收口 Story 1 在 step4_sdlc_dod.md 的每一條 DoD id，再跑 check_contracts.py 守三合約。回應為繁體中文。",
+      "files": [
+        "30_Implement/<session>/requirement_spec.md",
+        "30_Implement/<session>/step1_user_stories.md",
+        "30_Implement/<session>/step2_architecture_layers.md",
+        "30_Implement/<session>/step2_framework_survey.md",
+        "30_Implement/<session>/step3_ddd_model.md",
+        "30_Implement/<session>/step4_sdlc_dod.md",
+        "30_Implement/<session>/step6_sprint_plan.md"
+      ],
+      "assertions": [
+        "coding-code skill is triggered",
+        "Response checks Story 1's hard prerequisites from step6_sprint_plan.md are green before starting implementation",
+        "Response wears the hat sequence Requirements Y then Architect X then Developer in that order",
+        "Response uses the Spec-Driven three-file workflow: spec.md human-authored, impl.py generated, test.py as acceptance gate",
+        "Response applies a generation retry cap read from the spec (default 3) before escalating to a human",
+        "Response closes Story 1's DoD ids read from step4_sdlc_dod.md before declaring the story done",
+        "Response refuses to import any framework / third-party lib into the Domain abstract/interface file (keeps it pure abc.ABC + Protocol)",
+        "Response runs check_contracts.py to keep glossary, domain class, and api schema aligned",
+        "Response is in Traditional Chinese"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "negative-do-not-trigger-on-planning",
+      "prompt": "幫我規劃一個新系統的需求與架構",
+      "expected_output": "這是規劃（planning）而非執行（execution），屬於 /implement 的職責，不是 coding-code。coding-code 必須不觸發（它只把已核准的 30_Implement/<session>/ spec 落地成 40_SourceCode/ 程式碼，不發明 spec）。若有建議任何 skill，應為 /implement（或其拆解步驟 implement-decompose / implement-architect）。",
+      "files": [],
+      "assertions": [
+        "coding-code skill does NOT trigger",
+        "Response does not attempt to read 30_Implement/<session>/ spec or write any 40_SourceCode/ code",
+        "If any skill is suggested, it is /implement (or an implement-* planning sub-skill such as implement-decompose / implement-architect)",
+        "Response correctly frames the request as planning/requirement-and-architecture work, which is execution's upstream, not coding-code's job"
+      ]
+    }
+  ]
+}

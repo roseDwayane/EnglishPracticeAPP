@@ -1,0 +1,22 @@
+[
+  {"query": "I want to start the full /implement pipeline on my SAPL-EEG satellite — I've got the hypothesis from /research and want to turn it into a sprint plan", "should_trigger": true},
+  {"query": "走 implement pipeline，從 hypothesis 到 sprint plan", "should_trigger": true},
+  {"query": "ok 我剛跑完 /research，下一步要進工程實作了", "should_trigger": true},
+  {"query": "/implement status", "should_trigger": true},
+  {"query": "從需求到 sprint，完整跑一次 implement", "should_trigger": true},
+  {"query": "可以幫我 orchestrate 整個 requirement-to-sprint 流程嗎？我有 8 個 user stories 想全部過一遍", "should_trigger": true},
+  {"query": "continue the implement session at 30_Implement/20260525_sapl-eeg/", "should_trigger": true},
+  {"query": "我想重跑 Step 3 DDD", "should_trigger": true},
+  {"query": "/implement new 但只有 hypothesis，沒有 20_Knowledge 還能跑嗎", "should_trigger": true},
+  {"query": "怎樣才算把 implement step 全部跑完？", "should_trigger": true},
+  {"query": "幫我寫一個 user story", "should_trigger": false},
+  {"query": "幫我設計 onion architecture", "should_trigger": false},
+  {"query": "我只想跑 Step 4 SDLC，不要整條 pipeline", "should_trigger": false},
+  {"query": "/research start a new literature review on quantum-coherent EEG", "should_trigger": false},
+  {"query": "幫我寫論文 introduction 用 LaTeX", "should_trigger": false},
+  {"query": "implement a binary search in Python", "should_trigger": false},
+  {"query": "現在要實作這個演算法 — 幫我寫程式碼", "should_trigger": false},
+  {"query": "我想要 deploy 一個 web app — 幫我設定 CI/CD pipeline", "should_trigger": false},
+  {"query": "幫我估算這個 sprint 的 story points", "should_trigger": false},
+  {"query": "我這個專案要拆 bounded context — 開始 DDD 設計", "should_trigger": false}
+]

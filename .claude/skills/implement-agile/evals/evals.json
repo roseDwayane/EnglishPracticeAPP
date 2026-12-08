@@ -1,0 +1,51 @@
+{
+  "skill_name": "implement-agile",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "sapl-eeg-l1-agile",
+      "prompt": "I just finished Step 4 on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 6 — Sprint Plan + Story Sequencing + Iteration Cadence. Output Traditional Chinese.",
+      "expected_output": "step6_sprint_plan.md with Story Sequencing (critical path identified), Sprint Plan (2-4 sprints minimum, more for L1), Iteration Cadence (Scrum ceremonies + per-sprint metrics), Seed correction.",
+      "assertions": [
+        "step6_sprint_plan.md exists",
+        "step6_sprint_plan.md contains Story Sequencing section with dependency analysis",
+        "step6_sprint_plan.md identifies a Critical Path explicitly",
+        "step6_sprint_plan.md contains at least 4 Sprint allocations with sprint goals + stories",
+        "step6_sprint_plan.md contains Iteration Cadence section with metrics + Scrum ceremonies",
+        "_seed_corrections.md exists with Agile Seed comparison",
+        "session JSON updated to current_step=6 with step6_sprint_count and step6_critical_path_length",
+        "step6_sprint_plan.md >= 20% Traditional Chinese characters",
+        "No Python files or scaffolds (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "small-project-l0-agile",
+      "prompt": "Run Step 6 on the satellite at 30_Implement/20260524_smallproj/. Output Traditional Chinese.",
+      "expected_output": "step6_sprint_plan.md scaled to L0 — 3-4 sprints, lightweight ceremonies, no fabricated velocity numbers.",
+      "assertions": [
+        "step6_sprint_plan.md exists",
+        "step6_sprint_plan.md contains 2-5 Sprint allocations (L0 scale)",
+        "step6_sprint_plan.md identifies critical path even if short",
+        "step6_sprint_plan.md adapts to L0 scale (lightweight ceremonies or 省略 language)",
+        "session JSON updated to current_step=6",
+        "step6_sprint_plan.md >= 20% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/small-project-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step4-agile",
+      "prompt": "Run Step 6 on 30_Implement/20260524_partial/.",
+      "expected_output": "Skill refuses with Traditional Chinese error pointing to /implement sdlc.",
+      "assertions": [
+        "Response contains Traditional Chinese error sentence",
+        "Error mentions /implement sdlc OR Step 4 OR step4_sdlc_dod",
+        "Fixture session contains NO step6_*.md",
+        "Response is concise (< 2500 characters)"
+      ],
+      "files": ["fixtures/no-step4-satellite/"]
+    }
+  ]
+}

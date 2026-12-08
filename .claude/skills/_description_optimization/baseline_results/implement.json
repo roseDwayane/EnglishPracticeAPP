@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement",
+  "description": "Orchestrate the SCHOLAR `/implement` pipeline \u2014 turn a research hypothesis into a Knowledge-anchored engineering spec across 7 steps (3D decomposition \u2192 user stories \u2192 architecture \u2192 DDD \u2192 SDLC \u2192 DevOps \u2192 sprint plan), pausing at 4 human checkpoints. Use this skill whenever the user invokes `/implement`, `/implement new`, `/implement continue`, `/implement status`, `/implement step N`, asks to 'run the implement pipeline', '\u8d70 implement pipeline', '\u5f9e hypothesis \u5230 sprint plan', 'requirement to sprint', '\u9700\u6c42\u5206\u6790\u6d41\u7a0b', or wants to manage a multi-step requirement-analysis session that spans more than one of the implement-* sub-skills. Also trigger after `/research` when the user wants to move into engineering. Use the matching `implement-*` sub-skill (decompose / userstory / architect / ddd / sdlc / devops / agile) only when the user explicitly names a single step in isolation.",
+  "results": [
+    {
+      "query": "\u8d70 implement pipeline\uff0c\u5f9e hypothesis \u5230 sprint plan",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "I want to start the full /implement pipeline on my SAPL-EEG satellite \u2014 I've got the hypothesis from /research and want to turn it into a sprint plan",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement status",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "ok \u6211\u525b\u8dd1\u5b8c /research\uff0c\u4e0b\u4e00\u6b65\u8981\u9032\u5de5\u7a0b\u5be6\u4f5c\u4e86",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5f9e\u9700\u6c42\u5230 sprint\uff0c\u5b8c\u6574\u8dd1\u4e00\u6b21 implement",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u53ef\u4ee5\u5e6b\u6211 orchestrate \u6574\u500b requirement-to-sprint \u6d41\u7a0b\u55ce\uff1f\u6211\u6709 8 \u500b user stories \u60f3\u5168\u90e8\u904e\u4e00\u904d",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "continue the implement session at 30_Implement/20260525_sapl-eeg/",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u60f3\u91cd\u8dd1 Step 3 DDD",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement new \u4f46\u53ea\u6709 hypothesis\uff0c\u6c92\u6709 20_Knowledge \u9084\u80fd\u8dd1\u55ce",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u600e\u6a23\u624d\u7b97\u628a implement step \u5168\u90e8\u8dd1\u5b8c\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb\u4e00\u500b user story",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08 onion architecture",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u53ea\u60f3\u8dd1 Step 4 SDLC\uff0c\u4e0d\u8981\u6574\u689d pipeline",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "/research start a new literature review on quantum-coherent EEG",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "implement a binary search in Python",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb\u8ad6\u6587 introduction \u7528 LaTeX",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u9019\u500b\u5c08\u6848\u8981\u62c6 bounded context \u2014 \u958b\u59cb DDD \u8a2d\u8a08",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u73fe\u5728\u8981\u5be6\u4f5c\u9019\u500b\u6f14\u7b97\u6cd5 \u2014 \u5e6b\u6211\u5beb\u7a0b\u5f0f\u78bc",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u60f3\u8981 deploy \u4e00\u500b web app \u2014 \u5e6b\u6211\u8a2d\u5b9a CI/CD pipeline",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u4f30\u7b97\u9019\u500b sprint \u7684 story points",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-devops",
+  "description": "Design Test Pyramid (per Onion layer: Domain pure unit / Application mocked / Adapter integration / Framework smoke) + CI/CD Pipeline Map + deployment strategy (trunk-based / GitFlow / blue-green / canary) + quantified Health Metrics (MTTR / SLA / DORA Four Keys). Use this skill whenever the user wants to '\u6e2c\u8a66\u91d1\u5b57\u5854', 'Test Pyramid', 'CI/CD', '\u90e8\u7f72\u7b56\u7565', 'deployment strategy', '\u5065\u5eb7\u5ea6\u6307\u6a19', 'health metrics', 'MTTR', 'SLA', 'blue-green', 'canary', '\u91d1\u7d72\u96c0', '\u85cd\u7da0\u90e8\u7f72', 'DORA metrics', invokes `/implement devops` or `/implement step 5`, asks to 'produce step5_devops_strategy.md', or has just finished `implement-sdlc` (Step 4). Also trigger on phrases like '\u5e6b\u6211\u9078 trunk-based \u9084\u662f canary' or 'per-layer \u6e2c\u8a66\u7b56\u7565 + CI/CD'. Outputs in Traditional Chinese.",
+  "results": [
+    {
+      "query": "\u5e6b\u6211\u898f\u5283 CI/CD pipeline + \u90e8\u7f72\u7b56\u7565 \u2014 blue-green \u9084\u662f canary\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Step 4 SDLC \u8dd1\u5b8c\uff0c\u4e0b\u4e00\u6b65 DevOps",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u505a per onion layer \u7684 Test Pyramid \u2014 Domain pure unit / Application mocked / Adapter integration",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement devops step 5 \u2014 Test Pyramid + CI/CD \u8a2d\u8a08",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "DORA 4 \u500b key metrics \u600e\u9ebc\u5957\u5230\u6211\u9019\u500b\u5c08\u6848",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u8a2d\u8a08 health metrics \u2014 MTTR \u8ddf SLA \u95be\u503c\u8981\u8a2d\u591a\u5c11\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "produce step5_devops_strategy.md with Test Pyramid + CI/CD + health metrics",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6e2c\u8a66\u91d1\u5b57\u5854\u8a72\u600e\u9ebc\u8ddf onion 4 \u5c64\u5c0d\u9f4a\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08\u90e8\u7f72\u7b56\u7565 + \u5065\u5eb7\u5ea6\u6307\u6a19\u57fa\u7dda",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u505a SDLC 5 \u968e\u6bb5 DoD \u77e9\u9663",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6392 sprint plan \u2014 8 \u500b story \u6392\u6210\u5e7e sprint",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u505a DDD bounded context \u8a2d\u8a08",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb user story + INVEST",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u9078 trunk-based / GitFlow / blue-green / canary \u4e00\u500b deployment strategy",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u8981\u5beb pytest fixture for integration tests",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211 deploy Streamlit app \u2014 \u63a8\u85a6\u54ea\u500b\u5e73\u53f0",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Docker container \u600e\u9ebc\u8a2d\u5b9a multi-stage build",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u505a framework survey + onion architecture",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "DevOps \u662f\u4ec0\u9ebc\uff1f\u7c21\u55ae\u4ecb\u7d39\u4e00\u4e0b",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Kubernetes \u8ddf Docker Swarm \u6bd4\u8f03",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

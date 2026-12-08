@@ -1,0 +1,22 @@
+[
+  {"query": "/implement ddd step 3 — 做 DDD 設計", "should_trigger": true},
+  {"query": "幫我畫 Bounded Context 和 Aggregate Root", "should_trigger": true},
+  {"query": "我的專案有 10 個 user story，要不要 L1 還是 L2 DDD？", "should_trigger": true},
+  {"query": "Step 2 architect 已經做完，下一步走 DDD", "should_trigger": true},
+  {"query": "Domain-Driven Design with evolution levels — apply L0/L1/L2 rubric", "should_trigger": true},
+  {"query": "寫 Ubiquitous Language 詞彙表 + Context Map", "should_trigger": true},
+  {"query": "幫我設計界限上下文 (繁中 DDD term)", "should_trigger": true},
+  {"query": "我這個 SaaS 訂閱系統要做 DDD — 拆 bounded context", "should_trigger": true},
+  {"query": "什麼時候該升級到 L2 full DDD？evolution triggers 有哪些？", "should_trigger": true},
+  {"query": "produce step3_ddd_model.md from step1 + step2 artifacts", "should_trigger": true},
+  {"query": "做 framework survey 跟 onion architecture", "should_trigger": false},
+  {"query": "幫我寫 user stories", "should_trigger": false},
+  {"query": "做 sprint planning — 8 個 story 排成幾 sprint", "should_trigger": false},
+  {"query": "我要 invest 跟做 portfolio analysis", "should_trigger": false},
+  {"query": "幫我設計 DDD 教學投影片 — 主題介紹用", "should_trigger": false},
+  {"query": "/journal blueprint 規劃論文", "should_trigger": false},
+  {"query": "Test Pyramid 設計 per onion layer", "should_trigger": false},
+  {"query": "DDD 是什麼？理論介紹", "should_trigger": false},
+  {"query": "domain knowledge extraction from documents", "should_trigger": false},
+  {"query": "幫我做需求拆解三維分析", "should_trigger": false}
+]

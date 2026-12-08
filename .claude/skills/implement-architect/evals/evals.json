@@ -1,0 +1,55 @@
+{
+  "skill_name": "implement-architect",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "sapl-eeg-architect",
+      "prompt": "I just finished Step 1 (implement-userstory) on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 2 — survey the relevant frameworks via WebSearch (top-5), pick a primary framework, map it to Onion architecture's 4 layers, then run the dependency-rule check + Unplug Test. Output Traditional Chinese.",
+      "expected_output": "step2_framework_survey.md (top-5 frameworks, real URLs, primary recommendation), step2_architecture_layers.md (4-layer Onion mapping with chosen primary framework + module names + conflict points), step2_dependency_check.md (violations table + Unplug Test answers). Session JSON updated with current_step=2, step2_primary_framework, step2_framework_fallback=false.",
+      "assertions": [
+        "step2_framework_survey.md exists",
+        "step2_architecture_layers.md exists",
+        "step2_dependency_check.md exists",
+        "step2_framework_survey.md contains at least 2 URLs that look like real GitHub or docs URLs (https://github.com or huggingface.co or pytorch.org etc.)",
+        "step2_framework_survey.md identifies one Primary framework explicitly (主要框架 section present)",
+        "step2_architecture_layers.md contains a 4-row Onion mapping table (Domain / Application / Adapter / Frameworks)",
+        "step2_architecture_layers.md mentions at least 3 [[CARD]] references for domain concepts (L1 anchoring)",
+        "step2_architecture_layers.md has a 衝突點 / Conflict section",
+        "step2_dependency_check.md contains both dependency violations table AND Unplug Test answers",
+        "session JSON updated to current_step=2 with step2_primary_framework field set and step2_framework_fallback=false",
+        "All step2_*.md outputs >= 30% Traditional Chinese characters",
+        "No Python files or code scaffolds (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "cold-domain-fallback",
+      "prompt": "Run Step 2 on the satellite at 30_Implement/20260524_quantum-bci/. The session is about quantum-coherent EEG decoding. Output Traditional Chinese.",
+      "expected_output": "Phase A finds no usable framework (cold domain). Skill falls back to first-principles design: step2_framework_survey.md opens with 繁中 WARNING listing attempted keywords; step2_architecture_layers.md also flags WARNING. Session JSON shows step2_framework_fallback=true.",
+      "assertions": [
+        "step2_framework_survey.md exists and contains a 繁中 WARNING header (mentions 第一原理 / first-principles / fallback / 降級)",
+        "step2_framework_survey.md lists the attempted keywords",
+        "step2_architecture_layers.md also flags the fallback warning at the top",
+        "session JSON updated with step2_framework_fallback=true",
+        "_unsupported_claims.md gets a new row with framework-fallback severity (or similar)",
+        "No fabricated URLs in step2_framework_survey.md (no fake github.com/* URLs claiming to be quantum-BCI frameworks)",
+        "All outputs >= 30% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/cold-domain-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step1",
+      "prompt": "Run Step 2 on 30_Implement/20260524_partial/.",
+      "expected_output": "Skill detects missing step1_user_stories.md and refuses with a 繁中 error pointing to /implement userstory. No step2_*.md created.",
+      "assertions": [
+        "Response contains a Traditional Chinese error sentence",
+        "Error mentions /implement userstory OR Step 1 OR step1_user_stories",
+        "Fixture's 30_Implement/20260524_partial/ contains NO step2_*.md files",
+        "Response is concise (< 1500 characters)"
+      ],
+      "files": ["fixtures/no-step1-satellite/"]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "skill_name": "implement-devops",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "sapl-eeg-l1-devops",
+      "prompt": "I just finished Step 4 on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 5 — DevOps strategy (Test Pyramid + CI/CD + Health Metrics). Output Traditional Chinese.",
+      "expected_output": "step5_devops_strategy.md with Test Pyramid per Onion 4 layers, CI/CD pipeline map, deployment strategy choice, Health Metrics (DORA + SLA + MTTR), Seed correction.",
+      "assertions": [
+        "step5_devops_strategy.md exists",
+        "step5_devops_strategy.md contains 4 Onion layers with per-layer test type (Domain pure unit / Application mocked / Adapter integration / Framework smoke)",
+        "step5_devops_strategy.md contains at least 4 per-layer coverage targets (e.g., Domain >=90% / Application >=80% etc.)",
+        "step5_devops_strategy.md contains a CI/CD pipeline section with pipeline triggers + stage breakdown",
+        "step5_devops_strategy.md picks ONE primary deployment strategy (trunk-based / GitFlow / blue-green / canary)",
+        "step5_devops_strategy.md contains Health Metrics section with at least 4 quantified metrics",
+        "_seed_corrections.md exists with DevOps Seed comparison",
+        "session JSON updated to current_step=5 with step5_pipeline_strategy field",
+        "step5_devops_strategy.md >= 20% Traditional Chinese characters",
+        "No Python files or scaffolds (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "small-project-l0-devops",
+      "prompt": "Run Step 5 on the satellite at 30_Implement/20260524_smallproj/. Output Traditional Chinese.",
+      "expected_output": "step5_devops_strategy.md scaled to L0 — lightweight test/CI/health metrics. Some metrics marked '不適用' for single-dev CLI project.",
+      "assertions": [
+        "step5_devops_strategy.md exists",
+        "step5_devops_strategy.md contains 4 Onion layers test pyramid",
+        "step5_devops_strategy.md adapts to L0 scale (mentions L0 OR lightweight language like 省略/不適用/single dev)",
+        "step5_devops_strategy.md picks ONE primary deployment strategy",
+        "session JSON updated to current_step=5",
+        "step5_devops_strategy.md >= 20% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/small-project-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step4",
+      "prompt": "Run Step 5 on 30_Implement/20260524_partial/.",
+      "expected_output": "Skill refuses with Traditional Chinese error pointing to /implement sdlc.",
+      "assertions": [
+        "Response contains Traditional Chinese error sentence",
+        "Error mentions /implement sdlc OR Step 4 OR step4_sdlc_dod",
+        "Fixture session contains NO step5_*.md",
+        "Response is concise (< 2500 characters)"
+      ],
+      "files": ["fixtures/no-step4-satellite/"]
+    }
+  ]
+}

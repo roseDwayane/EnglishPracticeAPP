@@ -1,0 +1,22 @@
+[
+  {"query": "/implement sdlc step 4 — 設計 SDLC 5 階段", "should_trigger": true},
+  {"query": "幫我寫 SDLC stages × Deliverables × DoD 矩陣", "should_trigger": true},
+  {"query": "Step 3 DDD 跑完，下一步呢？", "should_trigger": true},
+  {"query": "Definition of Done 怎麼量化？我要設每階段的閾值", "should_trigger": true},
+  {"query": "需求工程 / 系統設計 / 開發實作 / 系統測試 / 部署維運 — 列出每階段 deliverables", "should_trigger": true},
+  {"query": "我的專案要規劃 SDLC 5 階段 + 每階段 DoD criteria", "should_trigger": true},
+  {"query": "produce step4_sdlc_dod.md from step1-3 artifacts", "should_trigger": true},
+  {"query": "幫我列出每個 SDLC 階段該交付什麼東西", "should_trigger": true},
+  {"query": "完成定義有哪些量化指標？例如測試覆蓋率 ≥ 80%", "should_trigger": true},
+  {"query": "我要設驗收標準和階段交付物", "should_trigger": true},
+  {"query": "幫我做詳細的 Test Pyramid per onion layer", "should_trigger": false},
+  {"query": "幫我規劃 CI/CD pipeline topology", "should_trigger": false},
+  {"query": "排 sprint plan — 8 個 story 排成幾 sprint", "should_trigger": false},
+  {"query": "幫我設計 DDD Bounded Context", "should_trigger": false},
+  {"query": "/research-export 把篩選後的論文匯出成 APA 引用", "should_trigger": false},
+  {"query": "SDLC 模型有幾種 (Waterfall / Agile / Spiral)？理論介紹", "should_trigger": false},
+  {"query": "怎麼 quantify code quality？我要 metric ideas", "should_trigger": false},
+  {"query": "幫我把這個 docx 文件做完成度檢查", "should_trigger": false},
+  {"query": "MTTR 跟 SLA 怎麼設？", "should_trigger": false},
+  {"query": "幫我做依賴法則檢查 + 拔除插頭測試", "should_trigger": false}
+]

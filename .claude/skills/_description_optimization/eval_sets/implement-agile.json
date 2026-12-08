@@ -1,0 +1,22 @@
+[
+  {"query": "/implement agile step 6 — sprint plan + story sequencing", "should_trigger": true},
+  {"query": "排 sprint plan — 我有 8 個 story + 4 個 escalated UCs", "should_trigger": true},
+  {"query": "幫我做 Story Sequencing 找 critical path", "should_trigger": true},
+  {"query": "iteration cadence — Scrum ceremonies 每 sprint 怎麼跑", "should_trigger": true},
+  {"query": "我的 INVEST 評分都打完了，下一步排 sprint", "should_trigger": true},
+  {"query": "Step 5 DevOps 跑完，最後 Step 6 sprint 規劃", "should_trigger": true},
+  {"query": "幫我計算 critical path length + critical-path stories", "should_trigger": true},
+  {"query": "planning poker 跟 story points 怎麼用？這個 sprint 估算我要做", "should_trigger": true},
+  {"query": "produce step6_sprint_plan.md with sprint allocation", "should_trigger": true},
+  {"query": "敏捷規劃 — 我這 12 個 schedulable units 怎麼排 sprint", "should_trigger": true},
+  {"query": "幫我寫 user stories 8 個 + INVEST 評分", "should_trigger": false},
+  {"query": "DDD bounded context 設計", "should_trigger": false},
+  {"query": "Test Pyramid per onion layer + CI/CD topology", "should_trigger": false},
+  {"query": "做 SDLC 5 階段 × DoD 矩陣", "should_trigger": false},
+  {"query": "幫我做 framework survey + onion architecture", "should_trigger": false},
+  {"query": "Agile 跟 Waterfall 比較 — 理論介紹", "should_trigger": false},
+  {"query": "排我下週 5 個 meeting 的時間表", "should_trigger": false},
+  {"query": "幫我跑 Scrum sprint retro — 統整這 sprint 的 retro notes", "should_trigger": false},
+  {"query": "我的 calendar 滿了 — 幫我排事情", "should_trigger": false},
+  {"query": "/research init 新的 literature review", "should_trigger": false}
+]

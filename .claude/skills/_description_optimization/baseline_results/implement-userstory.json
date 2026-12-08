@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-userstory",
+  "description": "Turn a functional-requirements paragraph into concrete User Stories with Given-When-Then acceptance criteria and INVEST scoring, auto-escalating oversized stories (S \u2264 2 or E \u2264 2) into formal Use Case specs. Use this skill whenever the user wants to '\u5beb user story', '\u5beb\u4f7f\u7528\u8005\u6545\u4e8b', 'BDD scenarios', 'Given-When-Then', '\u9a57\u6536\u689d\u4ef6', 'Acceptance Criteria', 'INVEST \u8a55\u5206', 'Use Case \u898f\u683c', invokes `/implement userstory` or `/implement step 1`, asks to 'produce step1_user_stories.md', or has just finished `implement-decompose` (Step 0). Also trigger on phrases like '\u5e6b\u6211\u628a\u9019 8 \u500b\u529f\u80fd\u5beb\u6210 user story' or '\u6211\u60f3\u8981 BDD acceptance test \u7d66 stakeholders \u770b'. Outputs in Traditional Chinese.",
+  "results": [
+    {
+      "query": "/implement userstory step1 \u8d70\u8d77",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u505a INVEST \u8a55\u5206 \u2014 \u6211\u6709 6 \u500b story \u60f3\u8a55\u4f30",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u628a\u9019\u500b\u529f\u80fd\u9700\u6c42\u5beb\u6210 BDD scenarios with Gherkin",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Step 0 \u8dd1\u5b8c\u4e86\uff0c\u73fe\u5728\u9032 Step 1 user story",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb User Story \u2014 \u8eab\u70ba...\u6211\u60f3\u8981...\u4ee5\u4fbf\u65bc...",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5beb\u4f7f\u7528\u8005\u6545\u4e8b + \u9a57\u6536\u689d\u4ef6 + INVEST",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u9019\u500b user story \u592a\u5927\uff0c\u8981\u4e0d\u8981\u5347\u7d1a\u6210 Use Case \u898f\u683c\u66f8\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Given-When-Then \u9a57\u6536\u689d\u4ef6\u600e\u9ebc\u5beb\uff1f\u5e6b\u6211\u628a\u9019\u4e9b stories \u5168\u90e8\u5beb\u4e00\u904d",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u6709 step0_three_dim_decomposition.md\uff0c\u4e0b\u4e00\u6b65\u5462\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u505a\u9700\u6c42\u62c6\u89e3\uff0c\u4e09\u7dad\u5206\u6790",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "produce step1_user_stories.md from the functional requirements",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb unit test \u7528 pytest \u52a0 BDD framework like behave",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u8a2d\u8a08 Bounded Context \u548c Aggregate",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u4f30 sprint\uff0c\u9019 8 \u500b story \u6392\u6210\u5e7e sprint",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "/research write \u958b\u59cb\u64b0\u5beb\u8ad6\u6587 introduction",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u8dd1 onion architecture + framework survey",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08 DoD \u91cf\u5316\u6307\u6a19",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u8981 invest in some stocks \u2014 \u63a8\u85a6\u5e7e\u652f\u6a19\u7684",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Test Pyramid \u8a2d\u8a08\u600e\u9ebc\u5206\u5c64\uff1f",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6545\u4e8b\u7684\u958b\u982d\u600e\u9ebc\u5beb\u5438\u5f15\u4eba\uff1f",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

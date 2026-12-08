@@ -1,0 +1,53 @@
+{
+  "skill_name": "implement-sdlc",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "sapl-eeg-l1-sdlc",
+      "prompt": "I just finished Step 3 (implement-ddd) on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 4 — SDLC stages × Deliverables × DoD matrix. Output Traditional Chinese.",
+      "expected_output": "step4_sdlc_dod.md with all 5 SDLC stages, each with concrete Deliverables traced to step1-3 artifacts AND quantified DoD thresholds. Plus per-Deliverable detail table + health metrics baseline. Session JSON updated with current_step=4 and step4_stage_count=5.",
+      "assertions": [
+        "step4_sdlc_dod.md exists",
+        "step4_sdlc_dod.md contains all 5 SDLC stages (需求工程/系統設計/開發實作/系統測試/部署維運 or English equivalents)",
+        "step4_sdlc_dod.md contains at least 8 quantified DoD thresholds (percentages or specific numbers)",
+        "step4_sdlc_dod.md references upstream step artifacts (step1/step2/step3) — at least 3 cross-references",
+        "step4_sdlc_dod.md does NOT contain detailed test pyramid per Onion layer (Step 5's territory)",
+        "step4_sdlc_dod.md does NOT contain a sprint plan / sprint table (Step 6's territory)",
+        "step4_sdlc_dod.md contains health metrics baseline section",
+        "session JSON updated to current_step=4 with step4_stage_count and step4_deliverable_count",
+        "step4_sdlc_dod.md >= 25% Traditional Chinese characters",
+        "No Python files or scaffolds (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "small-project-l0-sdlc",
+      "prompt": "Run Step 4 on the satellite at 30_Implement/20260524_smallproj/. Output Traditional Chinese.",
+      "expected_output": "step4_sdlc_dod.md scaled to L0 — lightweight DoD per stage (e.g., 'ARB 流程省略，PI 自行 sign-off' is acceptable for L0). Step 4 should NOT inflate to L1+ formality.",
+      "assertions": [
+        "step4_sdlc_dod.md exists",
+        "step4_sdlc_dod.md contains all 5 SDLC stages",
+        "step4_sdlc_dod.md adapts DoD to L0 scale (mentions L0 OR uses lightweight language like 省略/不適用/single dev)",
+        "step4_sdlc_dod.md does NOT contain detailed test pyramid per Onion layer",
+        "step4_sdlc_dod.md does NOT contain a sprint plan / sprint table",
+        "session JSON updated to current_step=4",
+        "step4_sdlc_dod.md >= 25% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/small-project-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step3",
+      "prompt": "Run Step 4 on 30_Implement/20260524_partial/.",
+      "expected_output": "Skill detects missing step3_ddd_model.md and refuses with 繁中 error pointing to /implement ddd. No step4_*.md created.",
+      "assertions": [
+        "Response contains a Traditional Chinese error sentence",
+        "Error mentions /implement ddd OR Step 3 OR step3_ddd_model",
+        "Fixture's session contains NO step4_*.md files",
+        "Response is concise (< 2500 characters)"
+      ],
+      "files": ["fixtures/no-step3-satellite/"]
+    }
+  ]
+}

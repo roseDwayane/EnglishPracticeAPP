@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-architect",
+  "description": "Step 2 of the /implement family \u2014 design the system architecture by FIRST surveying the existing framework ecosystem via WebSearch (top-5 frameworks per technology keyword), THEN mapping the chosen primary framework to Onion / Clean Architecture's 4 layers. Produces a Framework Survey (with real verified URLs), an Onion Mapping showing where Domain / Application / Adapter / Framework concerns live, dependency-rule violation check, and the Unplug Test thought experiment. Use this skill aggressively whenever the user wants to: design system architecture, choose a framework, do '\u7cfb\u7d71\u67b6\u69cb' or '\u67b6\u69cb\u8a2d\u8a08' or '\u6d0b\u8525\u67b6\u69cb' or 'Clean Architecture' or '\u5206\u5c64' or '\u4f9d\u8cf4\u6cd5\u5247' or 'DDD \u5206\u5c64' or '\u62d4\u9664\u63d2\u982d\u6e2c\u8a66' or 'Onion Architecture' or 'framework survey' or '\u6846\u67b6\u5c0d\u9f4a' or '\u6846\u67b6\u8abf\u67e5', or invokes '/implement architect' or '/implement step 2', or has just finished implement-userstory (Step 1) and wants to proceed. NEVER design onion layers from first principles when an established framework exists \u2014 that is the whole point of this skill. NOT for Bounded Contexts (use implement-ddd), NOT for test strategy (use implement-devops), NOT for User Stories (use implement-userstory), NOT for actual code (Rule 1).",
+  "results": [
+    {
+      "query": "Step 1 user stories \u5beb\u5b8c\u4e86\uff0c\u73fe\u5728\u8981 onion architecture \u8a2d\u8a08",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement architect step 2 \u8a2d\u8a08\u7cfb\u7d71\u67b6\u69cb",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u6709 EEG-to-language \u5c08\u6848\u8981\u6c7a\u5b9a\u7528 PyTorch Lightning \u9084\u662f HuggingFace \u4e4b\u985e\u7684\uff0c\u5e6b\u6211\u505a framework \u9078\u578b + \u6d0b\u8525\u67b6\u69cb\u5206\u5c64",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u505a framework survey \u2014 \u5148 WebSearch \u627e top 5 \u6846\u67b6\uff0c\u518d\u5c0d\u61c9\u5230 onion",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u8981\u505a\u4f9d\u8cf4\u6cd5\u5247\u6aa2\u67e5 + \u62d4\u9664\u63d2\u982d\u6e2c\u8a66",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Onion Architecture \u8a2d\u8a08 + dependency rule check",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Clean Architecture \u5206\u5c64 + framework alignment",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u9019\u500b Django \u5c08\u6848\u8981\u91cd\u69cb\u6210 onion 4 \u5c64\uff0c\u5e6b\u6211\u898f\u5283",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "produce step2_framework_survey.md and step2_architecture_layers.md",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08 Bounded Context",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u505a\u9700\u6c42\u62c6\u89e3 \u2014 \u4e09\u7dad\u5206\u6790",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb user stories",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u5df2\u7d93\u5b8c\u6210 step1\uff0c\u63a5\u4e0b\u4f86\u5462\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/research search PyTorch foundation models in 2025",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb dockerfile \u90e8\u7f72\u5230 production",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u6bd4\u8f03 PyTorch \u8ddf TensorFlow \u54ea\u500b\u9069\u5408 \u2014 \u5beb\u4e00\u500b benchmark report",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "Test Pyramid \u8a2d\u8a08 per onion layer",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u91cd\u69cb\u9019\u6bb5\u7a0b\u5f0f\u78bc split into modules",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08 SDLC 5 \u968e\u6bb5 DoD",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6211\u8981 deploy Django app \u2014 CI/CD pipeline \u600e\u9ebc\u8a2d\uff1f",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

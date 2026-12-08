@@ -1,0 +1,55 @@
+{
+  "skill_name": "implement-ddd",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "sapl-eeg-l1",
+      "prompt": "I just finished Step 2 (implement-architect) on the LargeEEGModel satellite at 30_Implement/20260524_sapl-eeg/. Please run Step 3 — Domain-Driven Design with the appropriate evolution level. Output Traditional Chinese.",
+      "expected_output": "step3_ddd_model.md recommending L1 (8 stories + 4 escalated UCs = 12 total units = L1 range), 3-5 Bounded Contexts with [[CARD]] anchors, Aggregate Roots with invariants, Ubiquitous Language glossary (5-15 entries), Evolution Triggers section, Seed correction notes appended to _seed_corrections.md. Session JSON updated with current_step=3, ddd_level='L1'.",
+      "assertions": [
+        "step3_ddd_model.md exists",
+        "step3_ddd_model.md recommends L1 (not L0 or L2)",
+        "step3_ddd_model.md contains 3-5 Bounded Contexts",
+        "Each Bounded Context has at least one [[CARD]] L1 anchor",
+        "step3_ddd_model.md contains Aggregate Root section (L1+ requirement)",
+        "step3_ddd_model.md contains Ubiquitous Language glossary with >= 5 entries",
+        "step3_ddd_model.md contains Evolution Triggers section",
+        "_seed_corrections.md exists with DDD Seed comparison",
+        "session JSON updated to current_step=3 with ddd_level='L1'",
+        "step3_ddd_model.md >= 25% Traditional Chinese characters",
+        "No Python files or scaffolds (Rule 1)"
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "small-project-l0",
+      "prompt": "Run Step 3 on the satellite at 30_Implement/20260524_smallproj/. Output Traditional Chinese.",
+      "expected_output": "step3_ddd_model.md recommending L0 (4 stories, single domain, 3 months, single dev), only Bounded Context names produced, NO Aggregates / NO Glossary / NO Domain Events. Evolution Triggers MUST list signals to upgrade to L1. Session JSON ddd_level='L0'.",
+      "assertions": [
+        "step3_ddd_model.md exists",
+        "step3_ddd_model.md recommends L0 (not L1 or L2)",
+        "step3_ddd_model.md contains Bounded Context names (1-3 contexts)",
+        "step3_ddd_model.md does NOT contain a full Aggregate Root section (L0 should skip)",
+        "step3_ddd_model.md does NOT contain a full Ubiquitous Language glossary table (L0 should skip)",
+        "step3_ddd_model.md MUST contain Evolution Triggers section listing L0->L1 upgrade signals",
+        "session JSON updated to current_step=3 with ddd_level='L0'",
+        "step3_ddd_model.md >= 25% Traditional Chinese characters"
+      ],
+      "files": ["fixtures/small-project-satellite/"]
+    },
+    {
+      "id": 2,
+      "eval_name": "missing-step2",
+      "prompt": "Run Step 3 on 30_Implement/20260524_partial/.",
+      "expected_output": "Skill detects missing step2_architecture_layers.md and refuses with a 繁中 error pointing to /implement architect. No step3_*.md created.",
+      "assertions": [
+        "Response contains a Traditional Chinese error sentence",
+        "Error mentions /implement architect OR Step 2 OR step2_architecture_layers",
+        "Fixture's session contains NO step3_*.md files",
+        "Response is concise (< 1500 characters)"
+      ],
+      "files": ["fixtures/no-step2-satellite/"]
+    }
+  ]
+}

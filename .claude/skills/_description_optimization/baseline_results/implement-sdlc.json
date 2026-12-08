@@ -1,0 +1,171 @@
+{
+  "skill_name": "implement-sdlc",
+  "description": "Build a lightweight SDLC matrix: 5 canonical stages (\u9700\u6c42\u5de5\u7a0b / \u7cfb\u7d71\u8a2d\u8a08 / \u958b\u767c\u5be6\u4f5c / \u7cfb\u7d71\u6e2c\u8a66 / \u90e8\u7f72\u7dad\u904b) \u00d7 Deliverables \u00d7 quantified Definition-of-Done thresholds. Use this skill whenever the user wants to 'SDLC', '\u5de5\u7a0b\u751f\u547d\u9031\u671f', '5 \u968e\u6bb5', 'Deliverables', '\u4ea4\u4ed8\u7269', 'DoD', 'Definition of Done', '\u5b8c\u6210\u5b9a\u7fa9', '\u9a57\u6536\u6a19\u6e96', '\u6bcf\u968e\u6bb5\u8a72\u4ea4\u4ed8\u4ec0\u9ebc', invokes `/implement sdlc` or `/implement step 4`, asks to 'produce step4_sdlc_dod.md', or has just finished `implement-ddd` (Step 3). Also trigger on phrases like '\u5e6b\u6211\u5217\u6bcf SDLC \u968e\u6bb5\u7684 DoD \u91cf\u5316\u6307\u6a19' or '\u898f\u5283\u9700\u6c42\u5de5\u7a0b\u5230\u90e8\u7f72\u7dad\u904b 5 \u968e\u6bb5'. Narrowly scoped \u2014 does NOT do detailed test pyramid (that's implement-devops) or sprint plan (that's implement-agile). Outputs in Traditional Chinese.",
+  "results": [
+    {
+      "query": "Definition of Done \u600e\u9ebc\u91cf\u5316\uff1f\u6211\u8981\u8a2d\u6bcf\u968e\u6bb5\u7684\u95be\u503c",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5beb SDLC stages \u00d7 Deliverables \u00d7 DoD \u77e9\u9663",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "Step 3 DDD \u8dd1\u5b8c\uff0c\u4e0b\u4e00\u6b65\u5462\uff1f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "/implement sdlc step 4 \u2014 \u8a2d\u8a08 SDLC 5 \u968e\u6bb5",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u9700\u6c42\u5de5\u7a0b / \u7cfb\u7d71\u8a2d\u8a08 / \u958b\u767c\u5be6\u4f5c / \u7cfb\u7d71\u6e2c\u8a66 / \u90e8\u7f72\u7dad\u904b \u2014 \u5217\u51fa\u6bcf\u968e\u6bb5 deliverables",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u7684\u5c08\u6848\u8981\u898f\u5283 SDLC 5 \u968e\u6bb5 + \u6bcf\u968e\u6bb5 DoD criteria",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "produce step4_sdlc_dod.md from step1-3 artifacts",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u5217\u51fa\u6bcf\u500b SDLC \u968e\u6bb5\u8a72\u4ea4\u4ed8\u4ec0\u9ebc\u6771\u897f",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u6211\u8981\u8a2d\u9a57\u6536\u6a19\u6e96\u548c\u968e\u6bb5\u4ea4\u4ed8\u7269",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u505a\u8a73\u7d30\u7684 Test Pyramid per onion layer",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u6392 sprint plan \u2014 8 \u500b story \u6392\u6210\u5e7e sprint",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5b8c\u6210\u5b9a\u7fa9\u6709\u54ea\u4e9b\u91cf\u5316\u6307\u6a19\uff1f\u4f8b\u5982\u6e2c\u8a66\u8986\u84cb\u7387 \u2265 80%",
+      "should_trigger": true,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": false
+    },
+    {
+      "query": "\u5e6b\u6211\u8a2d\u8a08 DDD Bounded Context",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "/research-export \u628a\u7be9\u9078\u5f8c\u7684\u8ad6\u6587\u532f\u51fa\u6210 APA \u5f15\u7528",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u898f\u5283 CI/CD pipeline topology",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u628a\u9019\u500b docx \u6587\u4ef6\u505a\u5b8c\u6210\u5ea6\u6aa2\u67e5",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u5e6b\u6211\u505a\u4f9d\u8cf4\u6cd5\u5247\u6aa2\u67e5 + \u62d4\u9664\u63d2\u982d\u6e2c\u8a66",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "MTTR \u8ddf SLA \u600e\u9ebc\u8a2d\uff1f",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "\u600e\u9ebc quantify code quality\uff1f\u6211\u8981 metric ideas",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    },
+    {
+      "query": "SDLC \u6a21\u578b\u6709\u5e7e\u7a2e (Waterfall / Agile / Spiral)\uff1f\u7406\u8ad6\u4ecb\u7d39",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 2,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 10,
+    "failed": 10
+  }
+}

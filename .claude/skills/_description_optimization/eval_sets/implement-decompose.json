@@ -1,0 +1,22 @@
+[
+  {"query": "/implement decompose 把這個 hypothesis 拆成三維度", "should_trigger": true},
+  {"query": "需求拆解：我有一份 step8_hypothesis_specification.md 想拆成 functional / architecture / process 三維", "should_trigger": true},
+  {"query": "幫我做 Knowledge anchor — 把 hypothesis 對到 20_Knowledge/ 的卡", "should_trigger": true},
+  {"query": "我要開始 implement pipeline 的 Step 0，做 requirement decomposition", "should_trigger": true},
+  {"query": "Step 0 of the implement family — three-dimensional analysis with 2D Intuitive Seeds", "should_trigger": true},
+  {"query": "從 research 跑完了，現在進工程；先把需求拆解一下", "should_trigger": true},
+  {"query": "decompose this requirement into the three engineering dimensions", "should_trigger": true},
+  {"query": "我要產 step0_three_dim_decomposition.md", "should_trigger": true},
+  {"query": "三維分析 + 2D 直覺種子", "should_trigger": true},
+  {"query": "幫我把這個需求anchored 到 Knowledge base，然後拆成 functional/architecture/process", "should_trigger": true},
+  {"query": "幫我寫 User Story", "should_trigger": false},
+  {"query": "設計 Bounded Context 和 Aggregate Root", "should_trigger": false},
+  {"query": "幫我做 framework survey + onion architecture", "should_trigger": false},
+  {"query": "SDLC 5 階段 × DoD 矩陣怎麼寫？", "should_trigger": false},
+  {"query": "需求分析的方法論有哪些？理論介紹一下", "should_trigger": false},
+  {"query": "把這個 PDF 摘要拆成三段", "should_trigger": false},
+  {"query": "/research init 新的 literature review", "should_trigger": false},
+  {"query": "/journal blueprint 規劃論文章節結構", "should_trigger": false},
+  {"query": "我的程式碼要 refactor 三維陣列的資料結構", "should_trigger": false},
+  {"query": "三維 CNN 模型怎麼設計", "should_trigger": false}
+]
